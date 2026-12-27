@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "language": "id",
   "regionKey": null,
-  "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
+  "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
   "landingPage": {
     "headline": "Tumpukan logistik Anda berhenti di portal. Emil terus berjalan.",
     "subheadline": "TMS Anda menyimpan kiriman. Kemudian seseorang membuka portbase, atau DMS, atau NCTS, atau layar eBooking operator, dan memasukkannya lagi dengan tangan. Tidak ada API yang menunggu di sisi lain, dan tidak akan pernah ada untuk sebagian besar dari mereka. Emil membawa data pengiriman yang disetujui dari TMS Anda ke portal tersebut. Ini melatih seluruh proses terlebih dahulu terhadap salinan lingkungan Anda yang sebenarnya, menunjukkan kepada pemberi pernyataan Anda dengan tepat apa yang akan dimasukkan, dan tidak melakukan apa pun sampai mereka menyetujuinya.",
@@ -578,7 +578,7 @@
     },
     "roiCalculator": {
       "methodologyVersion": 2,
-      "enabled": true,
+      "enabled": false,
       "kicker": "Business impact",
       "heading": "Harga & ROI",
       "subheading": "Pilih paket. Lihat proyeksi Anda.",
@@ -613,7 +613,7 @@
           "correction_minutes_before": null,
           "correction_minutes_after": null,
           "capacity_value_per_hour": null,
-          "customer_price": 129,
+          "customer_price": 950,
           "included_volume": 400,
           "overage_price": 2,
           "setup_fee": 3000,
@@ -980,7 +980,36 @@
             "showPackage": true,
             "showOutcomes": true
           }
-        ]
+        ],
+        "usagePackages": {
+          "base": {
+            "volume": 60,
+            "tokensPerOutput": 8000,
+            "platform_cost": 990,
+            "minutes": 18,
+            "automation": 50,
+            "review": 3,
+            "model_cost": 0,
+            "tools_cost": 0,
+            "infrastructure_cost": 0,
+            "higher_value_hours": 6,
+            "contribution_rate": 250
+          },
+          "medium": {
+            "volume": 120,
+            "tokensPerOutput": 8000,
+            "platform_cost": 1500,
+            "minutes": 18,
+            "automation": 50,
+            "review": 3,
+            "model_cost": 0,
+            "tools_cost": 0,
+            "infrastructure_cost": 0,
+            "higher_value_hours": 12,
+            "contribution_rate": 250
+          }
+        },
+        "defaultPackage": "medium"
       },
       "cta": {
         "primaryLabel": "Latih pengarsipan dengan Emil",

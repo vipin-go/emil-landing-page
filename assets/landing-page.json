@@ -577,11 +577,11 @@
     },
     "roiCalculator": {
       "methodologyVersion": 2,
-      "enabled": true,
+      "enabled": false,
       "kicker": "Business impact",
-      "heading": "Pricing & ROI",
-      "subheading": "Choose a plan. See your forecast.",
-      "disclaimer": "Planning estimates are separate from measured ROI. Only accepted outcomes and comparable recorded costs support measured returns.",
+      "heading": "What could DMS rehearsal return to your desk?",
+      "subheading": "Model one Dutch DMS 4.0 import workflow. Emil prepares and checks a review-ready packet; your authorised declarant still reviews and submits.",
+      "disclaimer": "Customer-provided and modeled estimates, not observed results or guaranteed savings. Emil does not submit, act as a declarant or customs broker, hold EORI or eHerkenning credentials, or guarantee DMS acceptance or compliance.",
       "currency": "EUR",
       "currencyCopy": {
         "native": "Amounts in {currency}.",
@@ -612,7 +612,7 @@
           "correction_minutes_before": null,
           "correction_minutes_after": null,
           "capacity_value_per_hour": null,
-          "customer_price": 129,
+          "customer_price": 950,
           "included_volume": 400,
           "overage_price": 2,
           "setup_fee": 3000,
@@ -929,7 +929,7 @@
         ],
         "pricing": {
           "basis": "tiered",
-          "label": "Pricing",
+          "label": "Your Emil price",
           "help": "Proposed production offer: €950 per month ex VAT for one DMS import workflow and desk, including 400 review-ready declarations, then €2 each, plus a €3,000 one-time mapping fee. Tokens set Emil’s delivery-cost floor; customers pay for the governed workflow and review-ready volume."
         },
         "presentation": {
@@ -979,7 +979,36 @@
             "showPackage": true,
             "showOutcomes": true
           }
-        ]
+        ],
+        "usagePackages": {
+          "base": {
+            "volume": 60,
+            "tokensPerOutput": 8000,
+            "platform_cost": 990,
+            "minutes": 18,
+            "automation": 50,
+            "review": 3,
+            "model_cost": 0,
+            "tools_cost": 0,
+            "infrastructure_cost": 0,
+            "higher_value_hours": 6,
+            "contribution_rate": 250
+          },
+          "medium": {
+            "volume": 120,
+            "tokensPerOutput": 8000,
+            "platform_cost": 1500,
+            "minutes": 18,
+            "automation": 50,
+            "review": 3,
+            "model_cost": 0,
+            "tools_cost": 0,
+            "infrastructure_cost": 0,
+            "higher_value_hours": 12,
+            "contribution_rate": 250
+          }
+        },
+        "defaultPackage": "medium"
       },
       "cta": {
         "primaryLabel": "Rehearse a filing with Emil",
@@ -1099,308 +1128,308 @@
         "autoDetectCountryLanguage": true,
         "generatedTranslations": [
           {
-            "language": "ar",
+            "language": "es",
             "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.ar.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "bg",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.bg.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "ca",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.ca.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "co",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.co.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "cs",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.cs.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "da",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.da.json",
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.es.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-10-13T14:25:08.550Z"
           },
           {
             "language": "de",
             "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
             "assetPath": "assets/landing-page.de.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "el",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.el.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "es",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.es.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "et",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.et.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "fa",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.fa.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "fi",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.fi.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "fr",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.fr.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "he",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.he.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "hr",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.hr.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "hu",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.hu.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "id",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.id.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "it",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.it.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-10-13T14:25:08.550Z"
           },
           {
             "language": "ja",
             "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
             "assetPath": "assets/landing-page.ja.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "ko",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.ko.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "lt",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.lt.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "lv",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.lv.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "nb",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.nb.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "nl",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.nl.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "no",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.no.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "pl",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.pl.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-10-13T14:25:08.550Z"
           },
           {
             "language": "pt",
             "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
             "assetPath": "assets/landing-page.pt.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "ro",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.ro.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-10-13T14:25:08.550Z"
           },
           {
             "language": "ru",
             "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
             "assetPath": "assets/landing-page.ru.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-10-13T14:25:08.550Z"
           },
           {
-            "language": "sk",
+            "language": "it",
             "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.sk.json",
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.it.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-10-13T14:25:08.550Z"
           },
           {
-            "language": "sl",
+            "language": "pl",
             "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.sl.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "sr",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.sr.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "sv",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.sv.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "th",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.th.json",
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.pl.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-10-13T14:25:08.550Z"
           },
           {
             "language": "tr",
             "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
             "assetPath": "assets/landing-page.tr.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "uk",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.uk.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:25:08.550Z"
-          },
-          {
-            "language": "vi",
-            "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
-            "assetPath": "assets/landing-page.vi.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-10-13T14:25:08.550Z"
           },
           {
             "language": "zh",
             "regionKey": null,
-            "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
             "assetPath": "assets/landing-page.zh.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "fa",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.fa.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "vi",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.vi.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "cs",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.cs.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "id",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.id.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "ko",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.ko.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "uk",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.uk.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "hu",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.hu.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "ar",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.ar.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "sv",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.sv.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "ro",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.ro.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "el",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.el.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "da",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.da.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "fi",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.fi.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "he",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.he.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "sk",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.sk.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "th",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.th.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "bg",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.bg.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "hr",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.hr.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "nb",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.nb.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "lt",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.lt.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "sr",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.sr.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "sl",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.sl.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "ca",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.ca.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "et",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.et.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "no",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.no.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "lv",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.lv.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "co",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.co.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-13T14:25:08.550Z"
+          },
+          {
+            "language": "nl",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.nl.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-19T00:39:18.636Z"
+          },
+          {
+            "language": "fr",
+            "regionKey": null,
+            "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
+            "assetPath": "assets/landing-page.fr.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-10-21T08:40:13.712Z"
           }
         ]
       },
@@ -1600,6 +1629,19 @@
           }
         }
       }
+    },
+    "app": {
+      "schemaVersion": 1,
+      "teamId": "landing-page",
+      "id": "app.landing-page",
+      "renderer": "logistics-portal",
+      "versions": [
+        {
+          "id": "home",
+          "label": "Home",
+          "app": "5a4787987b54de7ad3602d1bd9c033d626da914e56679e4099e2fee9d3d3a1b8"
+        }
+      ]
     }
   }
 }

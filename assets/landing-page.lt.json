@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "language": "lt",
   "regionKey": null,
-  "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
+  "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
   "landingPage": {
     "headline": "Jūsų logistikos krūva sustoja portale. Emilis tęsia.",
     "subheadline": "Jūsų TMS saugo siuntą. Tada kažkas atidaro „Portbase“, DMS, NCT arba operatoriaus el. užsakymo ekraną ir vėl įveda jį ranka. Kitoje pusėje nelaukia API, o daugumai jų niekada nebus. EMIL į tuos portalus perneša patvirtintus siuntų duomenis iš jūsų TMS. Pirmiausia jis repetuoja visą bėgimą prieš jūsų tikrosios aplinkos kopiją, tiksliai parodo jūsų deklarantui, ką jis ruošiasi įvesti, ir nieko nedaro, kol jis to nepatvirtina.",
@@ -578,7 +578,7 @@
     },
     "roiCalculator": {
       "methodologyVersion": 2,
-      "enabled": true,
+      "enabled": false,
       "kicker": "Business impact",
       "heading": "Kainos ir ROI",
       "subheading": "Pasirinkite planą. Peržiūrėkite prognozę.",
@@ -613,7 +613,7 @@
           "correction_minutes_before": null,
           "correction_minutes_after": null,
           "capacity_value_per_hour": null,
-          "customer_price": 129,
+          "customer_price": 950,
           "included_volume": 400,
           "overage_price": 2,
           "setup_fee": 3000,
@@ -980,7 +980,36 @@
             "showPackage": true,
             "showOutcomes": true
           }
-        ]
+        ],
+        "usagePackages": {
+          "base": {
+            "volume": 60,
+            "tokensPerOutput": 8000,
+            "platform_cost": 990,
+            "minutes": 18,
+            "automation": 50,
+            "review": 3,
+            "model_cost": 0,
+            "tools_cost": 0,
+            "infrastructure_cost": 0,
+            "higher_value_hours": 6,
+            "contribution_rate": 250
+          },
+          "medium": {
+            "volume": 120,
+            "tokensPerOutput": 8000,
+            "platform_cost": 1500,
+            "minutes": 18,
+            "automation": 50,
+            "review": 3,
+            "model_cost": 0,
+            "tools_cost": 0,
+            "infrastructure_cost": 0,
+            "higher_value_hours": 12,
+            "contribution_rate": 250
+          }
+        },
+        "defaultPackage": "medium"
       },
       "cta": {
         "primaryLabel": "Išbandykite pateikimą su Emil",

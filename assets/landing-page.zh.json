@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "language": "zh",
   "regionKey": null,
-  "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
+  "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
   "landingPage": {
     "headline": "您的物流堆栈停在门户处。 Emil 继续。",
     "subheadline": "您的 TMS 持有货物。 然后有人打开 Portbase、DMS、NCTS 或运营商电子预订屏幕，并再次手动输入。 另一边没有 API 等待，而且大多数人永远不会有 API。 Emil 将您的 TMS 中批准的装运数据传输到这些门户中。 它首先对您真实环境的副本进行整个运行排练，向您的声明人显示它将要进入的确切内容，并且在他们批准之前什么都不做。",
@@ -578,7 +578,7 @@
     },
     "roiCalculator": {
       "methodologyVersion": 2,
-      "enabled": true,
+      "enabled": false,
       "kicker": "Business impact",
       "heading": "定价与 ROI",
       "subheading": "选择方案，查看预测。",
@@ -613,7 +613,7 @@
           "correction_minutes_before": null,
           "correction_minutes_after": null,
           "capacity_value_per_hour": null,
-          "customer_price": 129,
+          "customer_price": 950,
           "included_volume": 400,
           "overage_price": 2,
           "setup_fee": 3000,
@@ -980,7 +980,36 @@
             "showPackage": true,
             "showOutcomes": true
           }
-        ]
+        ],
+        "usagePackages": {
+          "base": {
+            "volume": 60,
+            "tokensPerOutput": 8000,
+            "platform_cost": 990,
+            "minutes": 18,
+            "automation": 50,
+            "review": 3,
+            "model_cost": 0,
+            "tools_cost": 0,
+            "infrastructure_cost": 0,
+            "higher_value_hours": 6,
+            "contribution_rate": 250
+          },
+          "medium": {
+            "volume": 120,
+            "tokensPerOutput": 8000,
+            "platform_cost": 1500,
+            "minutes": 18,
+            "automation": 50,
+            "review": 3,
+            "model_cost": 0,
+            "tools_cost": 0,
+            "infrastructure_cost": 0,
+            "higher_value_hours": 12,
+            "contribution_rate": 250
+          }
+        },
+        "defaultPackage": "medium"
       },
       "cta": {
         "primaryLabel": "通过 Emil 排练归档",

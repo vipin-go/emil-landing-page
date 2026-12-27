@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "language": "ru",
   "regionKey": null,
-  "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
+  "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
   "landingPage": {
     "headline": "Ваш логистический стек останавливается на портале. Emil продолжает идти.",
     "subheadline": "Ваша TMS удерживает посылку. Затем кто-то открывает Portbase, или DMS, или NCTS, или экран электронного бронирования оператора связи и снова вводит его вручную. На другой стороне нет никакого API, и для большинства из них его никогда не будет. Emil переносит данные об одобренных поставках из вашей TMS на эти порталы. Сначала он репетирует весь запуск на копии вашей реальной среды, показывает заявителю, что именно он собирается ввести, и ничего не делает, пока он не одобрит это.",
@@ -578,7 +578,7 @@
     },
     "roiCalculator": {
       "methodologyVersion": 2,
-      "enabled": true,
+      "enabled": false,
       "kicker": "Business impact",
       "heading": "Цены и ROI",
       "subheading": "Выберите тариф. Посмотрите прогноз.",
@@ -613,7 +613,7 @@
           "correction_minutes_before": null,
           "correction_minutes_after": null,
           "capacity_value_per_hour": null,
-          "customer_price": 129,
+          "customer_price": 950,
           "included_volume": 400,
           "overage_price": 2,
           "setup_fee": 3000,
@@ -980,7 +980,36 @@
             "showPackage": true,
             "showOutcomes": true
           }
-        ]
+        ],
+        "usagePackages": {
+          "base": {
+            "volume": 60,
+            "tokensPerOutput": 8000,
+            "platform_cost": 990,
+            "minutes": 18,
+            "automation": 50,
+            "review": 3,
+            "model_cost": 0,
+            "tools_cost": 0,
+            "infrastructure_cost": 0,
+            "higher_value_hours": 6,
+            "contribution_rate": 250
+          },
+          "medium": {
+            "volume": 120,
+            "tokensPerOutput": 8000,
+            "platform_cost": 1500,
+            "minutes": 18,
+            "automation": 50,
+            "review": 3,
+            "model_cost": 0,
+            "tools_cost": 0,
+            "infrastructure_cost": 0,
+            "higher_value_hours": 12,
+            "contribution_rate": 250
+          }
+        },
+        "defaultPackage": "medium"
       },
       "cta": {
         "primaryLabel": "Отрепетируйте подачу заявления по номеру Emil.",

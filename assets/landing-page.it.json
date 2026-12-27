@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "language": "it",
   "regionKey": null,
-  "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
+  "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
   "landingPage": {
     "headline": "Il tuo stack logistico si ferma al portale. Emil continua.",
     "subheadline": "Il tuo TMS detiene la spedizione. Quindi qualcuno apre Portbase, o DMS, o NCTS o uno schermo di eBooking del vettore e lo digita di nuovo a mano. Non ci sono API in attesa dall'altra parte e non ci saranno mai per la maggior parte di esse. Emil trasporta i dati di spedizione approvati dal tuo TMS in quei portali. Prova prima l'intera corsa contro una copia del tuo ambiente reale, mostra esattamente il tuo dichiarante cosa sta per entrare e non fa nulla finché non lo approvano.",
@@ -578,7 +578,7 @@
     },
     "roiCalculator": {
       "methodologyVersion": 2,
-      "enabled": true,
+      "enabled": false,
       "kicker": "Business impact",
       "heading": "Prezzi e ROI",
       "subheading": "Scegli un piano. Scopri la tua previsione.",
@@ -613,7 +613,7 @@
           "correction_minutes_before": null,
           "correction_minutes_after": null,
           "capacity_value_per_hour": null,
-          "customer_price": 129,
+          "customer_price": 950,
           "included_volume": 400,
           "overage_price": 2,
           "setup_fee": 3000,
@@ -980,7 +980,36 @@
             "showPackage": true,
             "showOutcomes": true
           }
-        ]
+        ],
+        "usagePackages": {
+          "base": {
+            "volume": 60,
+            "tokensPerOutput": 8000,
+            "platform_cost": 990,
+            "minutes": 18,
+            "automation": 50,
+            "review": 3,
+            "model_cost": 0,
+            "tools_cost": 0,
+            "infrastructure_cost": 0,
+            "higher_value_hours": 6,
+            "contribution_rate": 250
+          },
+          "medium": {
+            "volume": 120,
+            "tokensPerOutput": 8000,
+            "platform_cost": 1500,
+            "minutes": 18,
+            "automation": 50,
+            "review": 3,
+            "model_cost": 0,
+            "tools_cost": 0,
+            "infrastructure_cost": 0,
+            "higher_value_hours": 12,
+            "contribution_rate": 250
+          }
+        },
+        "defaultPackage": "medium"
       },
       "cta": {
         "primaryLabel": "Provare un'archiviazione con Emil",

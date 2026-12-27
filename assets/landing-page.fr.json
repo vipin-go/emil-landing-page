@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "language": "fr",
   "regionKey": null,
-  "sourceRevision": "76f19832e878119c6431cca91be4e71a57c57e9cbb6f55b6d029d211a76a82b1",
+  "sourceRevision": "d59a9226c0d70f86d7a4928d0162180c59b177a52474ba92896b4a5ef78f8bf7",
   "landingPage": {
     "headline": "Votre pile logistique s'arrête au portail. Emil continue.",
     "subheadline": "Votre TMS retient l'envoi. Ensuite, quelqu'un ouvre Portbase, ou DMS, ou NCTS, ou un écran de réservation électronique d'opérateur, et le saisit à nouveau à la main. Il n’y a pas d’API en attente de l’autre côté, et il n’y en aura jamais pour la plupart d’entre elles. Emil transporte les données d'expédition approuvées de votre TMS vers ces portails. Il répète d'abord l'intégralité de l'exécution sur une copie de votre environnement réel, montre à votre déclarant exactement ce qu'il s'apprête à saisir et ne fait rien jusqu'à ce qu'il l'approuve.",
@@ -59,7 +59,7 @@
       "logoImageUrl": "https://raw.githubusercontent.com/vipin-go/emil-landing-page/main/assets/media/icon.svg",
       "navItems": [
         {
-          "label": "Fonctionnalités",
+          "label": "Traits",
           "target": "about"
         },
         {
@@ -74,7 +74,7 @@
       "ctaLabel": "Porte un pilote"
     },
     "heroChat": {
-      "statusLabel": "En ligne",
+      "statusLabel": "en ligne",
       "inputPlaceholder": "Renseignez-vous au Emil à propos d'une exécution de portail…",
       "suggestedPrompts": [
         "répéter un dossier",
@@ -91,7 +91,7 @@
     "heroCharacterImage": "/landing-pages/emil/emil-fullbody-v4.png",
     "seoImage": {
       "src": "https://gabrieloperator.com/api/page-builder/media/d5d6694f-fadd-407d-a6e7-5018c7d70ce0/59d6931d-f6cb-4605-b4de-e648b8c1ae3b/content/emil-logistics-og-banner-v2-59d6931d-f6cb-4605-b4de-e648b8c1ae3b.jpg",
-      "alt": "Emil Logistics Persona: a character-free miniature cargo port with a ship, containers and warehouse."
+      "alt": "Emil Logistics Persona : un mini port de fret sans personnage avec un navire, des conteneurs et un entrepôt."
     },
     "contact": {
       "heading": "Un seul portail. Un processus. Un opérateur nommé.",
@@ -105,7 +105,7 @@
         "logoImage": "/landing-pages/emil/icon.svg",
         "navItems": [
           {
-            "label": "Fonctionnalités",
+            "label": "Traits",
             "target": "edge"
           },
           {
@@ -145,7 +145,7 @@
         "characterAlt": "Emil, un opérateur de portail logistique",
         "chat": {
           "roleLabel": "Opérations du portail des douanes et des transporteurs",
-          "statusLabel": "En ligne",
+          "statusLabel": "en ligne",
           "openingMessage": "Bonjour, je suis Emil. Donnez-moi un enregistrement d'expédition approuvé et je répéterai le travail du portail avant que quoi que ce soit soit soumis.",
           "inputPlaceholder": "Renseignez-vous au Emil sur le travail du portail…",
           "suggestions": [
@@ -578,11 +578,11 @@
     },
     "roiCalculator": {
       "methodologyVersion": 2,
-      "enabled": true,
+      "enabled": false,
       "kicker": "Business impact",
-      "heading": "Tarifs et ROI",
-      "subheading": "Choisissez une formule. Consultez vos prévisions.",
-      "disclaimer": "Prévisions et ROI mesuré sont distincts. Seuls les résultats acceptés et les coûts consignés comparables étayent le rendement mesuré.",
+      "heading": "Qu’est-ce que la répétition DMS pourrait rapporter à votre bureau ?",
+      "subheading": "Modélisez un workflow d’importation Dutch DMS 4.0. Emil prépare et vérifie un paquet prêt à être révisé ; votre déclarant autorisé examine et soumet toujours.",
+      "disclaimer": "Estimations fournies et modélisées par le client, sans résultats observés ni économies garanties. Emil ne soumet pas, n'agit pas en tant que déclarant ou courtier en douane, ne détient pas d'informations d'identification EORI ou eHerkenning, et ne garantit pas l'acceptation ou la conformité du DMS.",
       "currency": "EUR",
       "currencyCopy": {
         "native": "Amounts in {currency}.",
@@ -613,7 +613,7 @@
           "correction_minutes_before": null,
           "correction_minutes_after": null,
           "capacity_value_per_hour": null,
-          "customer_price": 129,
+          "customer_price": 950,
           "included_volume": 400,
           "overage_price": 2,
           "setup_fee": 3000,
@@ -724,8 +724,8 @@
             "help": "Compter les déclarations dans le workflow d'importation H1 sélectionné que Emil a pu répéter. N'incluez pas d'autres portails ou processus douaniers."
           },
           "accepted_rate": {
-            "label": "Taux d'acceptation attendu",
-            "help": "Part modélisée facultative des livrables acceptés par le destinataire. Ce n’est ni une garantie ni un résultat observé."
+            "label": "Expected acceptance rate",
+            "help": "Part modélisée facultative des résultats préparés acceptée par le destinataire. Ceci n’est pas une garantie ou un résultat observé."
           },
           "attendance_rate": {
             "label": "Expected attendance rate",
@@ -761,7 +761,7 @@
           },
           "cycles_per_unit": {
             "label": "Cycles par unité chaque mois",
-            "help": "Nombre de cycles de commande, d’examen ou de traitement par unité durant un mois type."
+            "help": "Combien de cycles de commande, de révision ou de traitement récurrents chaque unité exécute au cours d'un mois typique."
           },
           "tokens_per_output": {
             "label": "Jetons pour produire une unité",
@@ -784,16 +784,16 @@
             "help": "Hébergement, stockage et calcul incrémentiels pour cette charge de travail. Entrez zéro si aucun."
           },
           "platform_cost": {
-            "label": "Other delivery and support cost",
-            "help": "Modeled hosting, storage, monitoring and support cost, separate from the customer price."
+            "label": "Autres frais de livraison et de support",
+            "help": "Coûts d’hébergement, de stockage, de surveillance et de support modélisés, distincts du prix client."
           },
           "customer_price": {
             "label": "Monthly base subscription",
             "help": "Prix proposé pour un workflow d'import Desk et DMS, hors TVA."
           },
           "personal_value_per_hour": {
-            "label": "Valeur attribuée à 1 h (facultatif)",
-            "help": "Comparaison personnelle facultative. Ce n’est ni un salaire ni une économie en espèces garantie."
+            "label": "Valeur facultative que vous attribuez à une heure",
+            "help": "Une comparaison personnelle facultative uniquement. Il ne s’agit pas d’un salaire, ni d’une épargne en espèces garantie."
           },
           "capacity_value_per_hour": {
             "label": "Valeur horaire du spécialiste entièrement chargé",
@@ -930,7 +930,7 @@
         ],
         "pricing": {
           "basis": "tiered",
-          "label": "Tarification",
+          "label": "Your Emil price",
           "help": "Offre de production proposée : 950 € par mois HT pour un workflow et un bureau d'importation DMS, comprenant 400 déclarations prêtes à être révisées, puis 2 € chacune, plus 3 000 € de frais de cartographie uniques. Les jetons fixent le plancher des frais de livraison du Emil ; les clients paient pour le flux de travail régi et le volume prêt à être révisé."
         },
         "presentation": {
@@ -980,7 +980,36 @@
             "showPackage": true,
             "showOutcomes": true
           }
-        ]
+        ],
+        "usagePackages": {
+          "base": {
+            "volume": 60,
+            "tokensPerOutput": 8000,
+            "platform_cost": 990,
+            "minutes": 18,
+            "automation": 50,
+            "review": 3,
+            "model_cost": 0,
+            "tools_cost": 0,
+            "infrastructure_cost": 0,
+            "higher_value_hours": 6,
+            "contribution_rate": 250
+          },
+          "medium": {
+            "volume": 120,
+            "tokensPerOutput": 8000,
+            "platform_cost": 1500,
+            "minutes": 18,
+            "automation": 50,
+            "review": 3,
+            "model_cost": 0,
+            "tools_cost": 0,
+            "infrastructure_cost": 0,
+            "higher_value_hours": 12,
+            "contribution_rate": 250
+          }
+        },
+        "defaultPackage": "medium"
       },
       "cta": {
         "primaryLabel": "Répéter un dépôt au Emil",
@@ -995,45 +1024,45 @@
         "copy": {
           "navLabel": "Tarification",
           "heading": "Tarifs et ROI",
-          "intro": "Choisissez une formule. Consultez vos prévisions.",
+          "intro": "Choisissez un forfait. Voyez votre prévision.",
           "monthly": "Mois",
-          "weekly": "Sem.",
+          "weekly": "Semaine",
           "daily": "Jour",
-          "cost": "À payer",
-          "benefit": "Rendement estimé",
+          "cost": "Vous payez",
+          "benefit": "Retour estimé",
           "net": "Gain net",
           "roi": "ROI estimé",
-          "timeBenefit": "Valeur du temps prévue",
-          "timeRoi": "ROI temps estimé",
-          "timeBack": "Heures gagnées",
-          "missing": "Prévisions indisponibles",
-          "noRatio": "Not applicable",
-          "method": "Méthode de calcul",
-          "reset": "Réinit.",
+          "timeBenefit": "Valeur temporelle estimée",
+          "timeRoi": "ROI valeur temps",
+          "timeBack": "Heures retournées",
+          "missing": "Prévision indisponible",
+          "noRatio": "Non applicable",
+          "method": "Comment c'est calculé",
+          "reset": "Réinitialiser",
           "audience": "Public",
-          "includedVat": "TVA comprise",
-          "excludedVat": "Hors TVA",
+          "includedVat": "TVA incluse",
+          "excludedVat": "TVA excluse",
           "perMonth": "par mois",
-          "equivalents": "Facturé au mois. Moyennes par jour et semaine : ni frais quotidiens ou hebdomadaires, ni gains garantis.",
-          "timeNote": "La valeur prévisionnelle du temps représente une capacité libérée, pas un encaissement ni une baisse de la masse salariale. Les minutes nettes incluent vérification et validation.",
-          "estimateNote": "Prévisions et ROI mesuré sont distincts. Seuls les résultats acceptés et les coûts consignés comparables étayent le rendement mesuré.",
-          "limitNote": "Usage accru ou travail sur devis : contactez-nous. L’estimation couvre uniquement le forfait inclus.",
-          "timeFormula": "Valeur prévisionnelle du temps = travail inclus × minutes nettes libérées fixées ÷ 60 × valeur horaire de référence.",
-          "profitFormula": "Marge = sessions de recommandation éligibles × hausse de conversion ÷ 100 × profit par commande supplémentaire.",
-          "proceedsFormula": "Recettes en plus = lots ou collectes × (recettes nettes après − recettes nettes avant).",
-          "roiFormula": "Net = bénéfice − coût abonnement appli. ROI = net ÷ coût abonnement appli × 100. Forfaits gratuits : aucun ROI en %."
+          "equivalents": "Facturé mensuellement. Les chiffres journaliers et hebdomadaires sont des moyennes, pas des frais journaliers ou hebdomadaires ni des retours garantis.",
+          "timeNote": "La valeur temporelle prévisionnelle représente la capacité retournée, pas l'argent reçu ni une réduction de paie. Les minutes nettes incluent la vérification et l'approbation.",
+          "estimateNote": "Les estimations de planification sont distinctes du ROI mesuré. Seuls les résultats acceptés et les coûts enregistrés comparables soutiennent les retours mesurés.",
+          "limitNote": "Pour une utilisation plus importante ou un travail facturé séparément, contactez-nous. Cette estimation ne couvre que le forfait inclus.",
+          "timeFormula": "Valeur temporelle prévisionnelle = travail inclus × minutes nettes fixes retournées ÷ 60 × valeur horaire de référence.",
+          "profitFormula": "Marge bénéficiaire = sessions de recommandation éligibles × augmentation de conversion ÷ 100 × profit par commande supplémentaire.",
+          "proceedsFormula": "Produits incrémentaux = lots ou enlèvements × (produits nets après − produits nets avant).",
+          "roiFormula": "Net = bénéfice − coût de l'abonnement à l'application. ROI = net ÷ coût de l'abonnement à l'application × 100. Les forfaits gratuits n'ont pas de pourcentage de ROI."
         },
         "profiles": [
           {
             "id": "desk",
-            "label": "Poste · simulations",
+            "label": "Bureau · répétitions",
             "model": "time_value",
             "unitsPerWorkload": 1,
             "inputs": [
               {
                 "id": "units",
-                "label": "Simulations de déclaration par mois",
-                "help": "Les prévisions supposent l'utilisation du quota mensuel inclus. Les formules supérieures proposées augmentent à la fois la capacité et le prix.",
+                "label": "Répétitions de déclaration par mois",
+                "help": "La prévision suppose que l'allocation mensuelle incluse est utilisée. Des niveaux de brouillon plus élevés augmentent la capacité et le prix ensemble.",
                 "defaultValue": 100,
                 "min": 0,
                 "max": 100,
@@ -1042,8 +1071,8 @@
               },
               {
                 "id": "minutes_saved",
-                "label": "Minutes gagnées",
-                "help": "Prévision fixe tenant compte de la préparation, de la vérification, de la validation et des corrections ; pas une économie mesurée.",
+                "label": "Minutes économisées",
+                "help": "Prévision fixe après préparation, vérification, approbation et retouches ; pas une économie mesurée.",
                 "defaultValue": 5,
                 "min": -1440,
                 "max": 1440,
@@ -1053,7 +1082,7 @@
               {
                 "id": "hourly_value",
                 "label": "Valeur horaire",
-                "help": "Valorisation de référence fixe de la capacité libérée ; pas un encaissement ni une baisse de salaire.",
+                "help": "Valorisation de référence fixe de la capacité retournée ; pas d'argent reçu ni de réduction de salaire.",
                 "defaultValue": 34.9,
                 "min": 0,
                 "max": 1000,
@@ -1064,34 +1093,38 @@
             "offer": {
               "monthlyPrice": 129,
               "basis": "fixed",
-              "unit": "Poste · simulations",
+              "unit": "Bureau · répétitions",
               "vatIncluded": false,
               "includedUnits": 100,
-              "allowance": "100 simulations / 300 pages",
-              "extras": "Intégration DMS en production, mappage et envoi réel sur devis séparé.",
+              "allowance": "100 répétitions / 300 pages",
+              "extras": "L'intégration, la cartographie et la soumission en direct de la production DMS sont facturées séparément.",
               "free": {
                 "includedUnits": 1,
-                "allowance": "Gratuit · 1 simulation / 3 pages"
+                "allowance": "Gratuit · 1 répétition / 3 pages"
               },
               "trialDays": 7,
-              "trialLabel": "Essai de 7 jours · tarif mensuel ensuite"
+              "trialLabel": "Essai de 7 jours · prix mensuel ensuite"
             },
             "assumptions": [
-              "Prévisions révisées le 2026-10-13. Utilisation intégrale du quota inclus, travail disponible et scénario de capacité linéaire 1×/2×/3× ; aucune demande supplémentaire garantie.",
-              "Temps de tâche défini : 25 minutes manuelles contre 20 minutes humaines avec assistance par unité de travail, vérification, validation et corrections comprises. Les 5 minutes nettes (20%) sont un scénario, pas une performance observée de ce persona.",
-              "Le scénario de réduction du temps de 20% s'appuie sur des recherches sur les tâches intellectuelles assistées par l'IA. Leurs résultats ne prouvent pas d'économies pour ce persona ni pour chaque tâche : https://aiinstitute.hbs.edu/navigating-the-jagged-technological-frontier/",
-              "La capacité professionnelle libérée est valorisée à €34.90/heure, référence du coût horaire du travail dans l'ensemble de l'économie de l'UE pour 2025. Ce n'est ni un tarif propre à une profession ni une économie salariale : https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260331-2",
-              "Tous les chiffres sont prévisionnels. La mise en place, le temps d'apprentissage et les services supplémentaires sont exclus ; les gains nets réels peuvent être inférieurs ou négatifs. Aucune vente, aucun placement, financement, résultat pédagogique ou social n'est monétisé.",
-              "Le temps prévu de 25 minutes s'appuie sur les durées de déclaration du HMRC (19–28 minutes) ; c'est une référence de charge de travail britannique, pas une preuve d'économies lors des simulations d'Emil ni de dépôt réel : https://www.gov.uk/government/publications/customs-administrative-burden-wave-2/customs-administrative-burden-wave-2-executive-summary",
-              "L'accès gratuit se renouvelle chaque mois avec le quota de base affiché. Médias premium, intégrations et usage supplémentaire sont exclus. Les formules payantes offrent un essai de sept jours, limité à un quota gratuit de base, sans quota mensuel complet supplémentaire. Les prix affichés sont les tarifs récurrents après l'essai. Ces offres sont des propositions définies ; le calculateur n'attribue aucun droit d'accès et ne modifie pas la facturation."
+              "Prévision révisée le 2026-10-13. Utilisation mensuelle complète incluse, travail disponible et scénario de capacité linéaire 1x/2x/3x ; aucune demande supplémentaire n'est garantie.",
+              "Budget de tâche défini : 25 minutes manuelles contre 20 minutes humaines assistées par unité de travail, y compris la vérification, l'approbation et les retouches. Les 5 minutes nettes (20 %) sont un scénario, pas une performance de persona observée.",
+              "Le scénario de réduction de temps de 20 % est basé sur des recherches sur les tâches de connaissance assistées par l'IA. Ses résultats n'établissent pas d'économies pour ce persona ou pour chaque tâche : https://aiinstitute.hbs.edu/navigating-the-jagged-technological-frontier/",
+              "La capacité commerciale retournée est valorisée à 34,90 €/heure, la référence du coût horaire de la main-d'œuvre de l'économie européenne pour 2025. Ce n'est pas un taux spécifique à une profession ni une économie de masse salariale : https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260331-2",
+              "Tous les chiffres sont des prévisions. L'effort de configuration, le temps d'apprentissage et tous les services supplémentaires sont exclus ; les retours nets réels peuvent être inférieurs ou négatifs. Aucune vente, aucun placement, aucun financement, aucun résultat d'apprentissage ni aucun résultat social n'est monétisé.",
+              "Le budget de tâche de 25 minutes est basé sur les délais de déclaration de la HMRC (19–28 minutes) ; il s'agit d'une référence de charge de travail britannique, et non d'une preuve des économies de répétition d'Emil ou de la soumission en direct : https://www.gov.uk/government/publications/customs-administrative-burden-wave-2/customs-administrative-burden-wave-2-executive-summary",
+              "L'accès gratuit est renouvelé chaque mois avec l'allocation de base affichée. Les médias premium, les intégrations et l'utilisation supplémentaire sont exclus. Les niveaux payants ont un essai de sept jours ; l'utilisation d'essai est limitée à une allocation gratuite de base, pas à une allocation mensuelle complète supplémentaire. Les prix indiqués sont les prix récurrents après l'essai. Ce sont des propositions d'offres rédigées ; le calculateur ne provisionne pas les droits et ne modifie pas la facturation."
             ],
-            "loop": "Nouveaux documents déclaratifs → simuler, préparer le dossier de revue → contrôle client → noter la simulation achevée et l’effort de préparation/revue.",
-            "ctaLabel": "Voir la démo",
+            "loop": "Nouveaux documents de déclaration → répéter et préparer un dossier d'examen → le client vérifie → enregistrer le temps de répétition et de préparation/examen terminé.",
+            "ctaLabel": "Essayer la démo",
             "ctaTarget": "meet"
           }
         ]
       }
     }
+  },
+  "chatEmbedConfig": {},
+  "uiCopy": {
+    "impactLabel": "Impact commercial"
   },
   "translationIndex": [
     {
@@ -3674,7 +3707,7 @@
         "roiCalculator",
         "heading"
       ],
-      "sourceHash": "f605f95a678fe3249ebf6201cbc21b86ea72d7f4bc395cab6e017b8b91a674d6"
+      "sourceHash": "95d3ceeff159c28fd0279f1acee530e2531a039d35af93861be977f0dc5ed968"
     },
     {
       "path": [
@@ -3682,7 +3715,7 @@
         "roiCalculator",
         "subheading"
       ],
-      "sourceHash": "7e0335f15435324d6c9561bc41d72ac01fac940e282a3812a2a08f88ca4dd0d8"
+      "sourceHash": "a1959f51f2204c807a38f4422246304676c3b185b890285e82802f65fb866ee3"
     },
     {
       "path": [
@@ -3690,7 +3723,7 @@
         "roiCalculator",
         "disclaimer"
       ],
-      "sourceHash": "28bd6e46023484d9a6b075ba5e7539842d6a2e920782ed0979f21366d56ae02f"
+      "sourceHash": "2977fda0adeb81a4c17805addaf2d7a6fe67e08dcfa9f52c49d99e35c4acbda4"
     },
     {
       "path": [
@@ -5685,7 +5718,7 @@
         "pricing",
         "label"
       ],
-      "sourceHash": "dfe95783edfef7918760312f94edd764f4ce3ffd38b90c2c955a0cc3b250f040"
+      "sourceHash": "373dd7a457ac1abd4ada24fbdbd81b885f35a16e00f647de293d92c603b46e04"
     },
     {
       "path": [
@@ -6345,7 +6378,2402 @@
         "ctaLabel"
       ],
       "sourceHash": "6e5fe4ca7c07142fa81eef400c342dea7f8ba0422aa331c3880e6604db8d52a7"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "heroTitle"
+      ],
+      "sourceHash": "2a1bebef5a03bb1b779387d31306367a9937978da3c2c6badc93245e47633c4b"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "heroSubtitle"
+      ],
+      "sourceHash": "ebcfc084e9765dcc48210880579864794dba4ee9a6b3bd25ea93205d289e7547"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "navLabel"
+      ],
+      "sourceHash": "46d64918d46b9843dd871098d97b12cf5041eab180304668a27a14a523adbd0a"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "sectionOrder",
+        0
+      ],
+      "sourceHash": "d3db5338aae140c5cc04ac37690aa4f98041e14a042bc6473d54ecda8d95f93e"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "sectionOrder",
+        1
+      ],
+      "sourceHash": "fabd1530dda5027adb23f9edf0dc86ec74d9dd860669a180755be47e5d069029"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "sectionOrder",
+        2
+      ],
+      "sourceHash": "8edcc26c0f6c7256a71a8ede6b954ad9ec8dabf88f127c5e9d34f13cadefe11a"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "sectionOrder",
+        3
+      ],
+      "sourceHash": "6cb574fa10b6ee206bf9b8e73dcb1913e3ee52c09f4534027d01c354c0c2d68c"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "sectionOrder",
+        4
+      ],
+      "sourceHash": "2d46812ad105d5a10addc215a30d74fa0335d00b19545b210ee4d840e8796c3c"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "sectionOrder",
+        5
+      ],
+      "sourceHash": "60383486aeb8b6e49eb3b77dfe1503ca0a9ec191899446ab4875249a1b6823ad"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "introduction",
+        "label"
+      ],
+      "sourceHash": "b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "introduction",
+        "title"
+      ],
+      "sourceHash": "46d64918d46b9843dd871098d97b12cf5041eab180304668a27a14a523adbd0a"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "introduction",
+        "body"
+      ],
+      "sourceHash": "82e588066f6248825861e1df48bc7da8e88406e08482afa4dd9cc0080718839f"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "ingredients",
+        "label"
+      ],
+      "sourceHash": "87675db83a32caa1966ce6c94b089aea788ac3635683d9e5827390d4526ef41d"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "ingredients",
+        "cards",
+        0,
+        "title"
+      ],
+      "sourceHash": "ea93d6a262ecb87a9fa4d09edbd7654c046597936a8e235fc3949eb01775ff99"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "ingredients",
+        "cards",
+        0,
+        "description"
+      ],
+      "sourceHash": "b6ec7eabb3df4aa7ac887d22e6da1707b56fa5eb9e426bd0b4755c2b23c1d6f9"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "ingredients",
+        "cards",
+        1,
+        "title"
+      ],
+      "sourceHash": "13a8a2ddd789d4e53856f91cdd30b4f8fb6fdb11f8d030b979d79942129cd274"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "ingredients",
+        "cards",
+        1,
+        "description"
+      ],
+      "sourceHash": "759fef7801896ce9f1d65c863c98480fa5e34361aac09c43e7259f6674e1f38f"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "ingredients",
+        "cards",
+        2,
+        "title"
+      ],
+      "sourceHash": "5e196aa1115cee38458942fe759209ba404b08efc79d901cdf4f610a93b2e788"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "ingredients",
+        "cards",
+        2,
+        "description"
+      ],
+      "sourceHash": "137f9ce92099dda5cc4b80d3e71723f7e95cf21124857e964c81c916b49f92f9"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "ingredients",
+        "cards",
+        3,
+        "title"
+      ],
+      "sourceHash": "66d0f523a379b2de6f8d5fba3a817ebc395f7bcaa54cc132ca9dfa665d1e9378"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "ingredients",
+        "cards",
+        3,
+        "description"
+      ],
+      "sourceHash": "b4f15a81cc34a2a13f869b35f78c7de8f1d01120d22e08c55c5c577334d7dfa5"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "ingredients",
+        "cards",
+        4,
+        "title"
+      ],
+      "sourceHash": "c3963aedaac6c83c04cf8fb997b479c61e66b3caeecfadd2f2d4bd5b0aef1778"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "ingredients",
+        "cards",
+        4,
+        "description"
+      ],
+      "sourceHash": "c466d65c65645d2bb0cb6cd8ff688c832a208f6b02f8464129f72f3267650aac"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "ingredients",
+        "cards",
+        5,
+        "title"
+      ],
+      "sourceHash": "13904feee4c3fc99866f7836c321cf19741ad86df5ea72eb2ebfeecf70e9b20a"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "ingredients",
+        "cards",
+        5,
+        "description"
+      ],
+      "sourceHash": "a22708f39d3509d8b9530eed09933096d8cbeca4ef91d26f058109a8e1343fd7"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "label"
+      ],
+      "sourceHash": "d17d2d78d76e6a6cd13048de225e107ac73de4aa5f8914e58a0cfaa9698c373e"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        0,
+        "title"
+      ],
+      "sourceHash": "d8211e24e83d1600a1b0cfe2f7baa68e4d4eb71131a0b2b1b2050cba111ea481"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        0,
+        "items",
+        0
+      ],
+      "sourceHash": "b575622cfba6f284e5b357ab2a6e34a50acfdcd95cd22acc0a1a423b09e429fb"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        0,
+        "items",
+        1
+      ],
+      "sourceHash": "2902cfcf44bca341ef4c8734d579698c9a73083ce8aa4d74150de6fc390a9b4b"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        0,
+        "items",
+        2
+      ],
+      "sourceHash": "11bf1657f662888b53925107a02b117607585825bfc4230499c8c51ee509f705"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        1,
+        "title"
+      ],
+      "sourceHash": "1aa4cb0bcca76e92e30677e809bb3d4b5c066715ef4d558184e319496bcc5125"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        1,
+        "items",
+        0
+      ],
+      "sourceHash": "d5d494007dacf5f6b4e120a7da00d68ea34caef00f35fb1a530e958888586ce6"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        1,
+        "items",
+        1
+      ],
+      "sourceHash": "106c9b152aad4f1266d7bd478aeabe69079a00637bf5f8ca59374016faec0cff"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        1,
+        "items",
+        2
+      ],
+      "sourceHash": "e626775c5e16991c85924ebd6251aa48c89a0268a68b58defd4b0317195202ab"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        1,
+        "items",
+        3
+      ],
+      "sourceHash": "34b310e03698a03d1501205b09d3fe510f08dbcbe66901c16ab5505e0ed70388"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        1,
+        "items",
+        4
+      ],
+      "sourceHash": "68c5840915f7207893a8bac72800d3d256022a6e8ed6f94f6853b595266f9bca"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        1,
+        "items",
+        5
+      ],
+      "sourceHash": "ca6cc158ea30d99a619f3f6b56b7d74a75b38aa4cbc19032245937c26d55a4ec"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        1,
+        "items",
+        6
+      ],
+      "sourceHash": "513bf6ce54a6027006ef1c1ff0e2e38a75d02aa49e98da91c1722f51321abd4e"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        1,
+        "items",
+        7
+      ],
+      "sourceHash": "d7efb10795e0c53c05fb8778474e2a10fe22dd17a6bea625f6a986adc72ac675"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        1,
+        "items",
+        8
+      ],
+      "sourceHash": "61b318addf878a9645588b1b024a975b19580eef8944500adc5874adca7c412c"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        2,
+        "title"
+      ],
+      "sourceHash": "d534be829e32196b4d1e53b67103cf1e376b1d60071857572598c196abfefbc6"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        2,
+        "items",
+        0
+      ],
+      "sourceHash": "0d0c774dfa865d691e279e6c7681176c20f4db26b707ab7ed0caaae00b84c1bc"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        2,
+        "items",
+        1
+      ],
+      "sourceHash": "affc8023fbad425c7257df87c954789f957fe0406fac791dbdd67828584ae960"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        2,
+        "items",
+        2
+      ],
+      "sourceHash": "2201daefcdfab10b09859ffde6da58a5868cb946e811fcf15e0148e4f3b6d00a"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        2,
+        "items",
+        3
+      ],
+      "sourceHash": "259cf60e8f75b28b00e053ad48d7414ede72738946a8d449f95646d046fb10f1"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        2,
+        "items",
+        4
+      ],
+      "sourceHash": "4df5b42bdaeec8faf66c1d2fd3bd71b712feb2b7adf5604d0e878dad19bba42a"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        2,
+        "items",
+        5
+      ],
+      "sourceHash": "4d57e4d4764dc545dcebd2653ba1a89f0e7108ca84a989dbd494b17485da1769"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        2,
+        "items",
+        6
+      ],
+      "sourceHash": "29ef3d4c2c3e00dc492399f6d8116e6456c6fb9a80fd9e11bb2bb80d16fdf379"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        2,
+        "items",
+        7
+      ],
+      "sourceHash": "218e218d66c50be1c3fa3afe84cf66b06b147e1742836a724add580f69fd6c76"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        2,
+        "items",
+        8
+      ],
+      "sourceHash": "2f2b2154ac81915878296c02e04bcaa2dac3feed20d75e80b5821b6c2bcb37db"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        2,
+        "items",
+        9
+      ],
+      "sourceHash": "4ffc0f37d57cc265731e73427e317b7205859ad2b921eab60fcd7fbdebdb6e55"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        2,
+        "items",
+        10
+      ],
+      "sourceHash": "3be4b6aa2eeb520a21324d0978b5914832a10f605b84ab92fbb94cf24e296a76"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        2,
+        "items",
+        11
+      ],
+      "sourceHash": "9d70f68fd85ae60b10bb8e212a7b164fd993cbb4af68ad9b8c73b2fbd9ee654d"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        2,
+        "items",
+        12
+      ],
+      "sourceHash": "f7f28c34acd54c9da0e3560ecc0af159fe73fa8c34b0862947260090d7332d45"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        2,
+        "items",
+        13
+      ],
+      "sourceHash": "36cbf5b63f1253796c29d5ec8007794430d8d3a8d8c5daddc6b36d36060229b1"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        2,
+        "items",
+        14
+      ],
+      "sourceHash": "a5b0edf536e4b950a17bfea75bba1aa2f9be6c4d005b4f699313f85826174036"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        3,
+        "title"
+      ],
+      "sourceHash": "bc1b88907d3b748af99cb9d4ffc07a0118dad5dab21a9dbdcc5a17a09641364a"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        3,
+        "items",
+        0
+      ],
+      "sourceHash": "063cf02102a52d1f80c376962f0d1b7111d317dee7cb3b60df12f3e3deeed4b1"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        3,
+        "items",
+        1
+      ],
+      "sourceHash": "957365e1f935c5d0c3f98803be475804b95a765b67ffefc0371a5f56e1c8cae6"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        3,
+        "items",
+        2
+      ],
+      "sourceHash": "87b46e937244454708f50b049587079141e2bf8be2233b25b95ac5fa424c8d25"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        3,
+        "items",
+        3
+      ],
+      "sourceHash": "d1fd86639b39ba78dafe2799a4b9bfe6c82076cdb02a35754a2066d48c70241d"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "models",
+        "groups",
+        3,
+        "items",
+        4
+      ],
+      "sourceHash": "36b0f981ff8a43d99e59edd65aa03e991d28bbcd3cbb32714c44ef65574ba64f"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "label"
+      ],
+      "sourceHash": "318655cea4bd2096fbfad433d7c019bac40750d1a456fc34d366df41fcc77197"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "heroTitle"
+      ],
+      "sourceHash": "ba118bf7fc9c1aedc1edb28a0aa86e0b43b681f222af6616e13c43be87815b06"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "heroSubtitle"
+      ],
+      "sourceHash": "77ebc4193e241bc7af8ebe90eb6f953c720a93b93461171982e9d1fd2dd73805"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        0,
+        "label"
+      ],
+      "sourceHash": "1d25285d7182fd0ae4fcd84babf1b11f702dadb6168778693190d07cc2718257"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        0,
+        "emoji"
+      ],
+      "sourceHash": "e06829021bc3913d742a65d2ed3c99fb16098fe4145b13d07d91e8cfba36fe27"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        1,
+        "label"
+      ],
+      "sourceHash": "ecd986094baf521cc24a6ab567a9768a79374747e15f3cdcdf86e98273d037b1"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        1,
+        "emoji"
+      ],
+      "sourceHash": "a78ac3458cdb814c09de4250d7f10cbc222514b0ed6e59b75261b90afb7ed499"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        2,
+        "label"
+      ],
+      "sourceHash": "843c489421f4fa785f756e939880196454a68573ceeac0847a7b9af60fd3f12f"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        2,
+        "emoji"
+      ],
+      "sourceHash": "d2db969737bfd0b35c5f884fda0f746a704099327c1e058ee4251cdb8e3464fe"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        3,
+        "label"
+      ],
+      "sourceHash": "754787c2f88cf93298834f47ca25d39de8fae784693e5d46653e9645b9948de6"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        3,
+        "emoji"
+      ],
+      "sourceHash": "66ed0d39d626dfd0b4986116528bff9ce673d77e0c18c445af5a6c4aa2514e79"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        4,
+        "label"
+      ],
+      "sourceHash": "8b463ea23a7e0bf293b41aea951430b50acf28adb431e943a78b1211983d8cca"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        4,
+        "emoji"
+      ],
+      "sourceHash": "c8e4e19862f8b74a2f05a68a640361115653d6265d7f43d21bc034dfb7c88ebf"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        5,
+        "label"
+      ],
+      "sourceHash": "fe4338ad620c8d7c4905e0b4b350ca7d8b9d84cc9fc9055574f2d16362fdbc6a"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        5,
+        "emoji"
+      ],
+      "sourceHash": "68671e20a444551673e8852ad7499137054e89d9d5a73cfbb52cde180d02b4dc"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        6,
+        "label"
+      ],
+      "sourceHash": "45f16144c18cb09894ec3e2410e50711f7edcd915b80bf7c7151701dda0ee98a"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        6,
+        "emoji"
+      ],
+      "sourceHash": "25324858e0e5845ba7b4d5647562401bb3983735b8add51bc72a772796da09a1"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        7,
+        "label"
+      ],
+      "sourceHash": "ba118bf7fc9c1aedc1edb28a0aa86e0b43b681f222af6616e13c43be87815b06"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        7,
+        "emoji"
+      ],
+      "sourceHash": "1759f6d1795f1bcfe294f621007cf25782fb64a3b67f28bff1cb2f583d35a586"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        8,
+        "label"
+      ],
+      "sourceHash": "4d8bdb8972a21b8c38fcbbd4d135d0e1195a38a7d71fbb1573085a8275a8c557"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        8,
+        "emoji"
+      ],
+      "sourceHash": "bb0d0fdd6c36195950ff62c42e2a51ed3929fe7ca83fd249f3b2db323549d757"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        9,
+        "label"
+      ],
+      "sourceHash": "5710b435f90ac7fc54b5bdae5af3d6b989f7fd78d1ef095048d01d1edd89db12"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        9,
+        "emoji"
+      ],
+      "sourceHash": "62189301deed689547fb25b63349fed27614b9d23b6017198cabee353078a01a"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        10,
+        "label"
+      ],
+      "sourceHash": "7458199fe97a184002bfd3c42bae81371f0ae2229b5c0a257a9bae77e4f4eda8"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        10,
+        "emoji"
+      ],
+      "sourceHash": "b071966c6b050572b758eec1b1f4721e99059cff7453bfd81389851507f511f3"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        11,
+        "label"
+      ],
+      "sourceHash": "9363fa206c216edc02888ea7c06d219a2acb13da0c299889a8412e369508977b"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        11,
+        "emoji"
+      ],
+      "sourceHash": "d2db969737bfd0b35c5f884fda0f746a704099327c1e058ee4251cdb8e3464fe"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        12,
+        "label"
+      ],
+      "sourceHash": "a659b60d246dce8d4865d45673963de83d0e49a57e8559da98581c2bc5d7d97f"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        12,
+        "emoji"
+      ],
+      "sourceHash": "1eab4c7a8a688da2a9787177c89410af91f41b06c84a758de0db40004156abfa"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        13,
+        "label"
+      ],
+      "sourceHash": "5c74e5b8100c2f2ee2cd244394b8ffc6eedaa88d852f1e8b37b1f0297c02da3a"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        13,
+        "emoji"
+      ],
+      "sourceHash": "9b4d2794fb02714a7517246f88e4521eeb7e2b66cd408501022e56e76fce7a4d"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        14,
+        "label"
+      ],
+      "sourceHash": "58801e6907f0ab9dfdb8c867f98ccf2e35463c1b1acd55f556ed290fd4ce6603"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        14,
+        "emoji"
+      ],
+      "sourceHash": "69937d37e2d4d3e3ae5634f8dcedfd50fe2392260cd2b59541af975af3b70abc"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        15,
+        "label"
+      ],
+      "sourceHash": "2bca68c58bb49cce34097556d4b5a5a502b9d80b60335019d8bc0b6d7a319455"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        15,
+        "emoji"
+      ],
+      "sourceHash": "e0341fa11c8d9d2938cffd1d5fd3e035918f4095beca985a468b4d2d0366a154"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        16,
+        "label"
+      ],
+      "sourceHash": "d65819e43e55a7c231ee323379e2eb9817d9a08e719ef8cef31caec3b0d04ea8"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        16,
+        "emoji"
+      ],
+      "sourceHash": "5da4da8fd6d05060f85b369fb8578a8037c480dfe2b232443ba7a1896f56685b"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        17,
+        "label"
+      ],
+      "sourceHash": "fe1d9c7db3762da63c17852f7652e3d4a73154f90bcd90474550c7a552d3d0bf"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        17,
+        "emoji"
+      ],
+      "sourceHash": "c3884f73f3d1afe3513e8ac3f8b8babe35bb84a21bd95f6d76e57067dec5f10a"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        18,
+        "label"
+      ],
+      "sourceHash": "28fa038bb8bcf41d29db6d06d62f7d5dfaa97ec1586677ee3d001249922afdd8"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        18,
+        "emoji"
+      ],
+      "sourceHash": "6c5809014af8a550be393e1698042ca6dfc9850750ea62cf70fe87a31f0687e0"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        19,
+        "label"
+      ],
+      "sourceHash": "8625f6a2065b8178bd9397a1ed403a63fe5c8dae9dc8c5a7043f1873dfd437c6"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        19,
+        "emoji"
+      ],
+      "sourceHash": "01361f6d52380fe43ec1a3e045aafa3b95f0e7439f9724d0fd174529ab863df2"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        20,
+        "label"
+      ],
+      "sourceHash": "d20a89f64554d7a68f7394f6476ed5314f1f68a37604d349ad20129945080a09"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        20,
+        "emoji"
+      ],
+      "sourceHash": "b24b2e1cccad5b0b737822d1608e0f8c7e374e283c2faca40da2d459fa0dbbf4"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        21,
+        "label"
+      ],
+      "sourceHash": "71f4cf5c7a2308d0b3c0ac33bdfe309476c0cf67ceed521bf67d9f2f653f65fe"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        21,
+        "emoji"
+      ],
+      "sourceHash": "7cbb0f50866e9536f734c6a97f5174a5cde70f591985894ef378911e508b40f4"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        22,
+        "label"
+      ],
+      "sourceHash": "770341d6e89e04e8bb79afe2847b082492c9750dbe8f43725bbc5ee4afbffab5"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        22,
+        "emoji"
+      ],
+      "sourceHash": "67f2452bc7afa5ebc65086c85a514b795e6dfbfc1a28c6e3cde135cf3d797fa3"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        23,
+        "label"
+      ],
+      "sourceHash": "98b01b890687f9a075cb21e9b3015b56d14b05d582b4520105c26ab2e38b8970"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        23,
+        "emoji"
+      ],
+      "sourceHash": "dc995646fa63e6341722815793da6b59446105f8f4de2de2277548ec97ef3afc"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        24,
+        "label"
+      ],
+      "sourceHash": "096b861df6534e0d8968e16d6b46710fa4a6220b65610975941fa3686602c920"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        24,
+        "emoji"
+      ],
+      "sourceHash": "c50b8f52cf564f46eb1704faed946707ef58eb6aae5504648907f3dca125ba5f"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        25,
+        "label"
+      ],
+      "sourceHash": "5bcc40adf6e0a2a9c9317f9ac01481271b45ffdd5850d96b562752eee8167b85"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        25,
+        "emoji"
+      ],
+      "sourceHash": "cd8d221b4b943889c25250536fcdccba14c945bbd2a2db1d77c68302abe1754a"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        26,
+        "label"
+      ],
+      "sourceHash": "b4a077dadb3022cd6c7d56632b66a7041ed4669d5130428e6099b8a820a9cc68"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        26,
+        "emoji"
+      ],
+      "sourceHash": "fb577189c2608c80d4a05bc9215fd7a41ccdf490b18bb668f1424855dc401166"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        27,
+        "label"
+      ],
+      "sourceHash": "e2922f6751d4f93c7c3c08a283503c4c1a68b95ea1f69e4012cc2e36a96651d7"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        27,
+        "emoji"
+      ],
+      "sourceHash": "51c10311f0c048d2db5dc11f46f6bddd8ae1bc50d927bc8b011c0c81e67c6a32"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        28,
+        "label"
+      ],
+      "sourceHash": "dea070feef80bc953a309bf5c317c7c5cc963b3e63b85c39f4b8d59cf1fb7c97"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        28,
+        "emoji"
+      ],
+      "sourceHash": "dbe80e628977920af7552f3ea7118f310dfe59af419f4bad56e0cf7981435800"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        29,
+        "label"
+      ],
+      "sourceHash": "3411059cb8e0660e29dd7a3737e65a28b08eb01524a8ebc3d4168932649f23e6"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        29,
+        "emoji"
+      ],
+      "sourceHash": "d2db969737bfd0b35c5f884fda0f746a704099327c1e058ee4251cdb8e3464fe"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        30,
+        "label"
+      ],
+      "sourceHash": "a89a9329d3d41ad2a7a622a7018bb94175d5e9003ada3a903b124e859c27c9bd"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        30,
+        "emoji"
+      ],
+      "sourceHash": "aeea027a47405c996a5db1e9d101e630c03ef8e7954fd8ddf1677449dec5bd31"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        31,
+        "label"
+      ],
+      "sourceHash": "6f424303fa128a066aeeab07825892f4db33b65f8b342f9b0aab377b7293a2c7"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        31,
+        "emoji"
+      ],
+      "sourceHash": "f4a814916e016fc93733cf1f1ecb1a7afb2dfaacf932b7291624c7eb2adca5db"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        32,
+        "label"
+      ],
+      "sourceHash": "28886b7d4e9ce5874da3cd08701305ff196c6adc4da4bc6922ff9ecb792ba8e1"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        32,
+        "emoji"
+      ],
+      "sourceHash": "7b918b13c095d24a4d4e3faae876b92a132a0d5ade6362f06e0e09954bde7abc"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        33,
+        "label"
+      ],
+      "sourceHash": "e7f4fe2631bb6fd24f8c773821b2c4c7b3af6f9d89e7f7f7747c330b3020fdac"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        33,
+        "emoji"
+      ],
+      "sourceHash": "e05f8ed6434cc4cf3a548b5524291d0be7069662b2c4ff2b3def1d4ff5b85e49"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        34,
+        "label"
+      ],
+      "sourceHash": "8a9779f421280dfc90a1178539800fb0f3b5244af428b6125703ef068307e24b"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        34,
+        "emoji"
+      ],
+      "sourceHash": "7c4235e25dbb84b2878319c93c87fb4d83c8baa17689637d8f456e83b1f3e7a4"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        35,
+        "label"
+      ],
+      "sourceHash": "e8a6062c5c37291ed3c80c0f2e0b035e27d014ed476d26cdca9ede7da0eb73af"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        35,
+        "emoji"
+      ],
+      "sourceHash": "0c73118319d5727fce249c8c61975f8848f90c948fc1d294b305ae39a249933d"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        36,
+        "label"
+      ],
+      "sourceHash": "9ef3f1385ffbeefc66881799ebea41809f82610765d009ad329e6dc951ab79de"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        36,
+        "emoji"
+      ],
+      "sourceHash": "1eb160e87d65bdb3fae68e645f1005248e447d1d6dea7fe889d69afb974473e1"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        37,
+        "label"
+      ],
+      "sourceHash": "aa1324f5df4723a55619d35124537fe8740e437c5011c21a92328932e3ffc0de"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        37,
+        "emoji"
+      ],
+      "sourceHash": "6580b4bd9b1317555b85915cc037115292378e7286437ca384fba6c305466b7e"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        38,
+        "label"
+      ],
+      "sourceHash": "63c2dc51d089559ce10804e8184e2a80b717548fd33930b780214b2997c034cf"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        38,
+        "emoji"
+      ],
+      "sourceHash": "6580b4bd9b1317555b85915cc037115292378e7286437ca384fba6c305466b7e"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        39,
+        "label"
+      ],
+      "sourceHash": "4fe1bb67f3b92988075905928e77b585b1c1f536439dece2b80b80428d7f22ff"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        39,
+        "emoji"
+      ],
+      "sourceHash": "dd0cab222b772d40bc9fbdd380b877247353aa5fdcfe77aebb1a446e2e2f8379"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        40,
+        "label"
+      ],
+      "sourceHash": "be4ee906d3efecfc34a94a6cd378633a67f7f35d5abbc3f498715ac5dcbee54f"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        40,
+        "emoji"
+      ],
+      "sourceHash": "ed3d2988038975e3a5886fd3de157b71585f2b17cb748ca98dde39e258eb0599"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        41,
+        "label"
+      ],
+      "sourceHash": "4829406f52d7a110388a0f1a3ba61374c21d9def31b38966647d4888a4f19fab"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        41,
+        "emoji"
+      ],
+      "sourceHash": "6580b4bd9b1317555b85915cc037115292378e7286437ca384fba6c305466b7e"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        42,
+        "label"
+      ],
+      "sourceHash": "601883e0a2f723114eecd2607d821194af5f45301eaeada945e409904ffd4904"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        42,
+        "emoji"
+      ],
+      "sourceHash": "3aebf10176c5b8e38b168bd258e467799367a4ecc21304c99c40ae9f7d7bf0cb"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        43,
+        "label"
+      ],
+      "sourceHash": "04656c6fe003c7ae32e5e1e82f22fb0e41d765a383ffb95f17934281dfeb7285"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        43,
+        "emoji"
+      ],
+      "sourceHash": "81fbc1a057c410d465f0c25324005883bf14348b53867d3cf3c0f7d773f01ede"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        44,
+        "label"
+      ],
+      "sourceHash": "cd43b2d3b020afcee77e86b2fbfd4a4bc0d22908ae58338e8ea2d1ad6fbe77ca"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        44,
+        "emoji"
+      ],
+      "sourceHash": "c0042cdbdb991dd2b2e69dce91b4affd01617554f071bdad4d527d2d51e6b146"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        45,
+        "label"
+      ],
+      "sourceHash": "2247ef59ce645a146d29f5e059a417fded80ddf165fd9e6b57f254b03ccfeebd"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        45,
+        "emoji"
+      ],
+      "sourceHash": "6580b4bd9b1317555b85915cc037115292378e7286437ca384fba6c305466b7e"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        46,
+        "label"
+      ],
+      "sourceHash": "6bbef3a79c783f5e139dedc4c2f8dcab7b8e99a9c1cfa9526c3e9ca650a93ee7"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        46,
+        "emoji"
+      ],
+      "sourceHash": "6580b4bd9b1317555b85915cc037115292378e7286437ca384fba6c305466b7e"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        47,
+        "label"
+      ],
+      "sourceHash": "0112367e107e09ac81d104ffbdb71b75049c8a59712654a17cdab03dea62b9a0"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        47,
+        "emoji"
+      ],
+      "sourceHash": "a6ecb35265a385bcd7b6c08430ee807e55db14b89b22d007988ec4e754129ef2"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        48,
+        "label"
+      ],
+      "sourceHash": "9e61f8c4fbcae74c4e0cca3470e71f070312e29f6ab76bd03d401779267e628d"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        48,
+        "emoji"
+      ],
+      "sourceHash": "6580b4bd9b1317555b85915cc037115292378e7286437ca384fba6c305466b7e"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        49,
+        "label"
+      ],
+      "sourceHash": "135d78ac8f56a1a5b21841bd367e090f8107eea1946103a259c55601513bfca9"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        49,
+        "emoji"
+      ],
+      "sourceHash": "6580b4bd9b1317555b85915cc037115292378e7286437ca384fba6c305466b7e"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        50,
+        "label"
+      ],
+      "sourceHash": "a4504b3d0ff7fef9c601dc275765453ffa0a806c476ecaae2c8ff4c2fd2685f0"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        50,
+        "emoji"
+      ],
+      "sourceHash": "6580b4bd9b1317555b85915cc037115292378e7286437ca384fba6c305466b7e"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        51,
+        "label"
+      ],
+      "sourceHash": "ad705ee19c048a9f50f95320e110b07cd3296c596c2fbdb8e3bd8971ef85efaf"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        51,
+        "emoji"
+      ],
+      "sourceHash": "2268a369c438820578283c0b78d9df804478e24493f1859ea51e4a44fd7fc50c"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        52,
+        "label"
+      ],
+      "sourceHash": "f25499e9df5c322564c105324652ae38d3d90c30c57d63d51b4cc7618d40d997"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        52,
+        "emoji"
+      ],
+      "sourceHash": "6f3da29821f43fee074f238d343e4428aacfdca6250a45d8d69bc7dec07eee95"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        53,
+        "label"
+      ],
+      "sourceHash": "bafb66f32cd77a326693cd4dd80f6ea33788e5f0ed540ada155e61950b6fd380"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        53,
+        "emoji"
+      ],
+      "sourceHash": "74afcaf59bdc07b55156073ff095d5a88b3dbd22f5f9e7271e68addd35117b71"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        54,
+        "label"
+      ],
+      "sourceHash": "676f73a9f00aadc4f33b37eb7c9ef4dd2ca99112d0e4e9bf163d0f7142c02231"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        54,
+        "emoji"
+      ],
+      "sourceHash": "3f5f9582997c8c23ee5816077c66de328bf7e3e63a0907bae20b655c6257823a"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        55,
+        "label"
+      ],
+      "sourceHash": "7174557220603db9164a032e110711bf9f1670b27c99dcc0d4f5f114100961b0"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        55,
+        "emoji"
+      ],
+      "sourceHash": "3188b60bb1f5d631226f8787ade5b4e4ceeec0f45cf253f4fa33dc851a4ba2ae"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        56,
+        "label"
+      ],
+      "sourceHash": "33e00df2aac325324fabf87b73ad74dba6e566d33a88445f0f7b221cdd49b94c"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        56,
+        "emoji"
+      ],
+      "sourceHash": "0c354779126075f4a0ecf46e6e86ca08f6c0346b26af623d8940f30aabc768ea"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        57,
+        "label"
+      ],
+      "sourceHash": "7428909a1062757c7c7886759e31a39dc90a074ec63262814ef39e6bb56505d4"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        57,
+        "emoji"
+      ],
+      "sourceHash": "20d83dc706e5875aadd20f8f16ba6e465868624cd87a4be98415d22bf3f2a36f"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        58,
+        "label"
+      ],
+      "sourceHash": "6e7aac65db0112465ee368ee3ee8799025a8a52a722bab2ce9c615a9ca1e7938"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        58,
+        "emoji"
+      ],
+      "sourceHash": "e8398378bd9b9f91b6dc226c660bf0c17f71c7a4956deb2523e243dc161d0409"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        59,
+        "label"
+      ],
+      "sourceHash": "2c6ef73fc9e2947adcee4f2caf53fba77d3745bcc6854223336fe3998d2297b4"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        59,
+        "emoji"
+      ],
+      "sourceHash": "4e6984bead4558f2c811c744a43274cc1769999de4399d3509263331dde55a9a"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        60,
+        "label"
+      ],
+      "sourceHash": "6884e4dc730055b5fa078865884341f1a6acbac2b0cde02bcfa9adbdc734be8f"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        60,
+        "emoji"
+      ],
+      "sourceHash": "7c0d3f6dcf3a95078cd0bdd4a5987970b3586c2b25e36a7d84791b3345c88147"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        61,
+        "label"
+      ],
+      "sourceHash": "ad9ffa0196ff915454a68477098d49432429e62954dda8c208a75e2e5be1a358"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        61,
+        "emoji"
+      ],
+      "sourceHash": "99d77ce2270da0e927a63728c83594968c7745075506843bc716c0d1a5d66bfe"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        62,
+        "label"
+      ],
+      "sourceHash": "ef13b74e5743472305b5858d4be4ff835d6ee0b015a3e896add6edd49e4fc2c7"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "languages",
+        "chips",
+        62,
+        "emoji"
+      ],
+      "sourceHash": "b2b66f119a435ae6ebe5e2155b6542f0a52c33656690bebf6ee9c0532dc93b36"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "agentToAgent",
+        "label"
+      ],
+      "sourceHash": "a2315787d54f7faeeeb5c0fe9a44efb21d8c974bf07dbe41b707b18efcec153a"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "agentToAgent",
+        "headline"
+      ],
+      "sourceHash": "6b34f764a707d15c6c6355665ec7305521774cae4c74ea8d473c0e59825c5503"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "agentToAgent",
+        "sourceAgents",
+        0
+      ],
+      "sourceHash": "246ef8c1130d56f5d9df740a4b26c033a8b9c064daba9bb0a052d18993e87373"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "agentToAgent",
+        "sourceAgents",
+        1
+      ],
+      "sourceHash": "a7b90ee8facf0aed66654381629a6ae2983257dfe5daad4ae455dbf49fc6d39b"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "agentToAgent",
+        "sourceAgents",
+        2
+      ],
+      "sourceHash": "ee3e7690173b4911009847e38a74c97769e4e7b816cf1690370223231259da94"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "agentToAgent",
+        "sourceAgents",
+        3
+      ],
+      "sourceHash": "75ab9be288fc07524b4a9703cff3f6634e3fe029ac6112fb67a2911140f92bb7"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "agentToAgent",
+        "inputs",
+        0
+      ],
+      "sourceHash": "ac40ae1e8d41291c59c7f09640725d31f88930b2074aad8adb17959d97bc1497"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "agentToAgent",
+        "inputs",
+        1
+      ],
+      "sourceHash": "be7e2f20129365c2899b2c11bfc465541e61b1858f45bf0248cf99b9271bc707"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "agentToAgent",
+        "inputs",
+        2
+      ],
+      "sourceHash": "c9a9639463c21952df7b8b15ebd3f526a3d49a3c2c5fdc32b0d8405263b6322f"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "agentToAgent",
+        "inputs",
+        3
+      ],
+      "sourceHash": "bc1b88907d3b748af99cb9d4ffc07a0118dad5dab21a9dbdcc5a17a09641364a"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "agentToAgent",
+        "inputs",
+        4
+      ],
+      "sourceHash": "1240054e2040d953387ebf79e65d1fb8f97da66ea1ee13aa81dbbff55620fbe1"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "agentToAgent",
+        "stages",
+        0,
+        "title"
+      ],
+      "sourceHash": "a6e600a10fede40f648be37a700467776215ed2da3c271e9d02fa2987190a0a0"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "agentToAgent",
+        "stages",
+        0,
+        "description"
+      ],
+      "sourceHash": "c6cf9555382b42d0572f9fcb572eef09b380a9f9d2b632b5f1a707d37e8f207b"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "agentToAgent",
+        "stages",
+        1,
+        "title"
+      ],
+      "sourceHash": "fa8ed0bdabdd6bcb1c0746f1d3e15212f7f3439d74339fbaaf16c60c0a80fb8e"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "agentToAgent",
+        "stages",
+        1,
+        "description"
+      ],
+      "sourceHash": "d92522179fac38e8109c937b01455da50b9a46a654674c03e13e2e20a7bcfe6e"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "agentToAgent",
+        "stages",
+        2,
+        "title"
+      ],
+      "sourceHash": "49e49bb4401e67bd54ffe1e9ab6c2af87ddad0cdc8ca1c84ba1b4e94234438ba"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "agentToAgent",
+        "stages",
+        2,
+        "description"
+      ],
+      "sourceHash": "90d52f29c5ce32df7dc143850616be63058cc99455c29b3840ee1c24c1a4817f"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "agentToAgent",
+        "stages",
+        3,
+        "title"
+      ],
+      "sourceHash": "464c4ffd019e1e9691dcf0537c797353ef2b1c1d4833d3d463e5b74ae4547344"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "agentToAgent",
+        "stages",
+        3,
+        "description"
+      ],
+      "sourceHash": "db957a9eeba58efab90c72a063a72d1710f8259d73c136bcb83121629ae8de24"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "agentToAgent",
+        "stages",
+        4,
+        "title"
+      ],
+      "sourceHash": "16730bfc71e5bcfbc11fd30abfd7841d87f6c6b8fe08a54547102d581058a77a"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "agentToAgent",
+        "stages",
+        4,
+        "description"
+      ],
+      "sourceHash": "7bb090a7d1bbf433f7fe735fb25ed7254f1b8f6dfd545d9f9e54c8ffc83d4c47"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "agentToAgent",
+        "outputs",
+        0
+      ],
+      "sourceHash": "ea8ae7700ed50a2ed26d70cf343cd39ab98441f5249e2215047f63a2bb9cbfad"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "agentToAgent",
+        "outputs",
+        1
+      ],
+      "sourceHash": "1d04c5391d6a10747056a3080c54dd888380fd189367e15e38f664295c266343"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "agentToAgent",
+        "outputs",
+        2
+      ],
+      "sourceHash": "cf518583abc66f7cd9b631fa04f6fa656eca416e013d03b93912861bbfdec0b4"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "agentToAgent",
+        "outputs",
+        3
+      ],
+      "sourceHash": "5e3b500947998e5e9b63bffa5ae9c4f35a9c8716ab3b10c1948e6f8fc8be0c8d"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "agentToAgent",
+        "centerLabel"
+      ],
+      "sourceHash": "2a1bebef5a03bb1b779387d31306367a9937978da3c2c6badc93245e47633c4b"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "getStarted",
+        "label"
+      ],
+      "sourceHash": "61e8d44ad423a4a0951b21b9d11440a1c23a881fe79335c367f63be251c64800"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "getStarted",
+        "studioTitle"
+      ],
+      "sourceHash": "0aa91af2ec4c1fd761cc39b838088c06ef2190a5f72ab1e4f6fe7e7487bce5b7"
+    },
+    {
+      "path": [
+        "chatEmbedConfig",
+        "about",
+        "getStarted",
+        "ctaLabel"
+      ],
+      "sourceHash": "b698de84990e76a813d7d24034ce4638985022206908945b9439c0266c62a9a8"
+    },
+    {
+      "path": [
+        "uiCopy",
+        "impactLabel"
+      ],
+      "sourceHash": "6c5abf86039c27808cca9593f9001d5aa7ccd09f6152cc64d0360ae0e0f64f4f"
     }
   ],
-  "generatedAt": "2026-10-13T14:25:08.550Z"
+  "generatedAt": "2026-10-21T08:40:13.712Z"
 }
